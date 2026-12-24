@@ -1,0 +1,9 @@
+.weights/
+.cache/
+__pycache__/
+*.pyc
+*.npz
+*.pkl
+*.log
+results/checkpoints/
+results/normalization/
