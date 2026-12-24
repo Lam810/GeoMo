@@ -9,7 +9,7 @@
   <a href="https://lam810.github.io/papers/geomo/"><img src="https://img.shields.io/badge/Project-Page-16846a?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IndoaXRlIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIiAvPgogIDxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIiAvPgogIDxwYXRoIGQ9Ik0yIDEyaDIwIiAvPgo8L3N2Zz4K&amp;labelColor=444444" height="24" alt="Project page"></a>
 </p>
 
-<p><b>Zeteng Lin<sup>1</sup> &nbsp;路&nbsp; Xihui Wu<sup>1,2</sup> &nbsp;路&nbsp; Mengyuan Ding<sup>3</sup></b></p>
+<p><b>Zeteng Lin<sup>1</sup> &nbsp;&middot;&nbsp; Xihui Wu<sup>1,2</sup> &nbsp;&middot;&nbsp; Mengyuan Ding<sup>3</sup></b></p>
 <p><sup>1</sup> HKUST (Guangzhou), China &nbsp; <sup>2</sup> Shenzhen University, China<br>
 <sup>3</sup> Northeastern University, USA</p>
 
