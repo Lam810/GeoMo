@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the GeoMo project; the arXiv manuscript is pending author review."
+message: "Please cite the GeoMo paper on arXiv."
 title: "GeoMo: Geometry Is Enough for Camera-Motion Recognition"
 type: software
 url: https://github.com/Lam810/GeoMo
@@ -13,3 +13,18 @@ authors:
   - family-names: Ding
     given-names: Mengyuan
     affiliation: "Northeastern University, USA"
+
+preferred-citation:
+  type: article
+  title: "GeoMo: Geometry Is Enough for Camera-Motion Recognition"
+  authors:
+    - family-names: Lin
+      given-names: Zeteng
+    - family-names: Wu
+      given-names: Xihui
+    - family-names: Ding
+      given-names: Mengyuan
+  year: 2026
+  journal: arXiv
+  doi: 10.48550/arXiv.2612.41154
+  url: https://arxiv.org/abs/2612.41154

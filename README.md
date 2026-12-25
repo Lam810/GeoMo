@@ -4,6 +4,7 @@
 <h3>Geometry Is Enough for Camera-Motion Recognition</h3>
 
 <p>
+  <a href="https://arxiv.org/abs/2612.41154"><img src="https://img.shields.io/badge/arXiv-2612.41154-b31b1b?logo=arxiv&amp;logoColor=white" height="24" alt="arXiv paper"></a>
   <a href="https://huggingface.co/Zeteng/GeoMo"><img src="https://img.shields.io/badge/Hugging%20Face-Models-ffb000?logo=huggingface&amp;logoColor=FFD21E&amp;labelColor=444444" height="24" alt="Hugging Face models"></a>
   <a href="https://github.com/Lam810/GeoMo"><img src="https://img.shields.io/badge/GitHub-Code-2563eb?logo=github&amp;logoColor=white&amp;labelColor=444444" height="24" alt="GitHub code"></a>
   <a href="https://lam810.github.io/papers/geomo/"><img src="https://img.shields.io/badge/Project-Page-16846a?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IndoaXRlIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIiAvPgogIDxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIiAvPgogIDxwYXRoIGQ9Ik0yIDEyaDIwIiAvPgo8L3N2Zz4K&amp;labelColor=444444" height="24" alt="Project page"></a>
@@ -62,3 +63,20 @@ This release supports inference and scoring. Training scripts, benchmark media a
 Performance varies across sources and drops on combined motions and questions outside the fixed vocabulary. Report the evaluation subset alongside the score.
 
 The weights are licensed under CC BY-NC 4.0. See the [code notice](https://github.com/Lam810/GeoMo/blob/main/NOTICE.md) and [citation](https://github.com/Lam810/GeoMo/blob/main/CITATION.cff).
+
+## Citation
+
+```bibtex
+@misc{lin2026geomo,
+  title         = {GeoMo: Geometry Is Enough for Camera-Motion Recognition},
+  author        = {Zeteng Lin and Xihui Wu and Mengyuan Ding},
+  year          = {2026},
+  eprint        = {2612.41154},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.41154},
+  url           = {https://arxiv.org/abs/2612.41154}
+}
+```
+
+[DOI](https://doi.org/10.48550/arXiv.2612.41154)
